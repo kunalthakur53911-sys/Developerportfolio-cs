@@ -1,6 +1,6 @@
-ASHISH VATS
+KUNAL
 
-Roll Number: 2601730008
+Roll Number: 2601730048
 
 B.Tech Computer Science Engineering
 K.R. Mangalam University
@@ -21,6 +21,6 @@ PROJECTS
 - GitHub API Integration
 
 CONTACT
-Email: vatsaashish2009@gmail.com
-GitHub: https://github.com/ralcoralson
-LinkedIn: https://www.linkedin.com/in/ashish-vats-b1ab3224b/
+Email: kunalthakur53911@gmail.com
+GitHub:https://github.com/kunalthakur53911-sys
+LinkedIn: https://www.linkedin.com/in/kunal-bhati-05a21732b/
