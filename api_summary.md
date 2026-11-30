@@ -1,7 +1,7 @@
 API Documentation
 GitHub API
 Endpoint
-https://api.github.com/users/ralcoralson
+https://github.com/kunalthakur53911-sys
 
 Purpose
 Returns public profile information of a GitHub user.
