@@ -10,8 +10,8 @@
 
 ## 👨‍💻 About Me
 
-**Name:** Ashish Vats  
-**Roll Number:** 2601730008  
+**Name:** Kunal 
+**Roll Number:** 2601730048  
 **Course:** B.Tech Computer Science Engineering  
 **University:** K.R. Mangalam University
 
