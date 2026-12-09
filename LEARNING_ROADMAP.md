@@ -1,6 +1,6 @@
 # Six-Semester Technical Learning Roadmap
 
-**Student:** Ashish Vats  
+**Student:** Kunal  
 **University:** K.R. Mangalam University  
 **Programme:** B.Tech CSE (AI & ML)  
 **Batch:** 2026–2030  
